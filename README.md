@@ -2,7 +2,9 @@
 
 **Something alive that follows the mouse.** A glass blob, a flame, glowing water, dust in a sunbeam or a ball of wind, in any box on your page.
 
-[Try it without code](https://app.p-stevenson.com/dev-tools/living-cursor-maker/) · [Download](https://app.p-stevenson.com/dev-tools/living-cursor-maker/#download) · [Examples](examples) · [Functions](#functions)
+**▶ [Use it live in your browser](https://app.p-stevenson.com/dev-tools/living-cursor-maker/)** on app.p-stevenson.com. No sign-up, and nothing to install.
+
+[Download](https://app.p-stevenson.com/dev-tools/living-cursor-maker/#download) · [Examples](examples) · [Functions](#functions)
 
 ![A glass blob over the words HELLO THERE, bending the letters behind it](screenshots/glass.jpg)
 
