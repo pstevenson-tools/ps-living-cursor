@@ -1,0 +1,41 @@
+{
+  "name": "ps-living-cursor",
+  "version": "1.0.0",
+  "description": "A glass blob, fire, glowing water, a sunbeam or wind that follows the mouse. One small file, no libraries.",
+  "keywords": [
+    "cursor",
+    "mouse-effect",
+    "webgl",
+    "canvas",
+    "liquid-glass",
+    "particles",
+    "animation",
+    "hero-section",
+    "javascript"
+  ],
+  "homepage": "https://app.p-stevenson.com/dev-tools/living-cursor-maker/",
+  "bugs": "https://github.com/pstevenson-tools/ps-living-cursor/issues",
+  "license": "MIT",
+  "author": "Peter Stevenson (https://app.p-stevenson.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pstevenson-tools/ps-living-cursor.git"
+  },
+  "main": "dist/ps-living-cursor.js",
+  "module": "dist/ps-living-cursor.mjs",
+  "types": "dist/ps-living-cursor.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/ps-living-cursor.d.ts",
+      "import": "./dist/ps-living-cursor.mjs",
+      "default": "./dist/ps-living-cursor.js"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "unpkg": "dist/ps-living-cursor.min.js",
+  "jsdelivr": "dist/ps-living-cursor.min.js",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ]
+}
